@@ -1,0 +1,6 @@
+{
+  "name": "Ben 10: Omniverse Chronology",
+  "description": "A 3D action game featuring 40 transformable Ben 10 aliens across four eras, custom 10-alien playlists, epic multi-phase boss battles, synthesized character voice acting, 250 achievements, and an interactive 3D Museum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
